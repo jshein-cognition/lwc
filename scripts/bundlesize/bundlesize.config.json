@@ -11,6 +11,14 @@
         {
             "path": "packages/@lwc/wire-service/dist/index.js",
             "maxSize": "1.07KB"
+        },
+        {
+            "path": "packages/@lwc/engine-core/dist/index.js",
+            "maxSize": "22KB"
+        },
+        {
+            "path": "packages/@lwc/ssr-runtime/dist/index.js",
+            "maxSize": "8KB"
         }
     ]
 }

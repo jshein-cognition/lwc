@@ -36,12 +36,12 @@ export default defineConfig({
                 '**/packages/lwc/**',
             ],
             thresholds: {
-                // SSR compiler/runtime is relatively newer, so has lower thresholds for now
+                // SSR compiler/runtime now meets the same standards as other packages
                 '**/packages/@lwc/ssr-*/**': {
-                    branches: 90,
-                    functions: 90,
-                    lines: 90,
-                    statements: 90,
+                    branches: 95,
+                    functions: 95,
+                    lines: 95,
+                    statements: 95,
                 },
 
                 '!**/packages/@lwc/ssr-*/**': {
